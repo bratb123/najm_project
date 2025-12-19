@@ -1,0 +1,58 @@
+D:\university\PROJECT\najm_project\najm_project\bin\Debug\najm_project.exe.config
+D:\university\PROJECT\najm_project\najm_project\bin\Debug\najm_project.exe
+D:\university\PROJECT\najm_project\najm_project\bin\Debug\najm_project.pdb
+D:\university\PROJECT\najm_project\najm_project\obj\Debug\najm_project.Form1.resources
+D:\university\PROJECT\najm_project\najm_project\obj\Debug\najm_project.Properties.Resources.resources
+D:\university\PROJECT\najm_project\najm_project\obj\Debug\najm_project.csproj.GenerateResource.Cache
+D:\university\PROJECT\najm_project\najm_project\obj\Debug\najm_project.exe
+D:\university\PROJECT\najm_project\najm_project\obj\Debug\najm_project.pdb
+D:\university\PROJECT\najm_project\najm_project\bin\Debug\HDB.mdf
+D:\university\PROJECT\najm_project\najm_project\bin\Debug\HDB_log.ldf
+D:\university\PROJECT\najm_project\najm_project\obj\Debug\najm_project.csprojResolveAssemblyReference.cache
+D:\university\PROJECT\najm_project\najm_project\obj\Debug\najm_project.Clients.resources
+D:\university\PROJECT\najm_project\najm_project\obj\Debug\najm_project.Reservation.resources
+D:\university\PROJECT\najm_project\najm_project\obj\Debug\najm_project.Rooms.resources
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\bin\Debug\najm_project.exe.config
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\obj\Debug\najm_project.exe
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\obj\Debug\najm_project.pdb
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\bin\Debug\HDB.mdf
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\bin\Debug\HDB_log.ldf
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\bin\Debug\najm_project.exe
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\bin\Debug\najm_project.pdb
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\obj\Debug\najm_project.csprojResolveAssemblyReference.cache
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\obj\Debug\najm_project.Clients.resources
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\obj\Debug\najm_project.Form1.resources
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\obj\Debug\najm_project.Properties.Resources.resources
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\obj\Debug\najm_project.Reservation.resources
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\obj\Debug\najm_project.Rooms.resources
+C:\Users\a\Desktop\مشاريع c# IT3\نجم الدين + عبد الله فؤاد + محمد عبدالله قراضة\najm_project\obj\Debug\najm_project.csproj.GenerateResource.Cache
+C:\Users\a\Desktop\PROJECT\najm_project\bin\Debug\najm_project.exe.config
+C:\Users\a\Desktop\PROJECT\najm_project\obj\Debug\najm_project.exe
+C:\Users\a\Desktop\PROJECT\najm_project\obj\Debug\najm_project.pdb
+C:\Users\a\Desktop\PROJECT\najm_project\bin\Debug\HDB.mdf
+C:\Users\a\Desktop\PROJECT\najm_project\bin\Debug\HDB_log.ldf
+C:\Users\a\Desktop\PROJECT\najm_project\bin\Debug\najm_project.exe
+C:\Users\a\Desktop\PROJECT\najm_project\bin\Debug\najm_project.pdb
+C:\Users\a\Desktop\PROJECT\najm_project\obj\Debug\najm_project.csprojResolveAssemblyReference.cache
+C:\Users\a\Desktop\PROJECT\najm_project\obj\Debug\najm_project.Clients.resources
+C:\Users\a\Desktop\PROJECT\najm_project\obj\Debug\najm_project.Form1.resources
+C:\Users\a\Desktop\PROJECT\najm_project\obj\Debug\najm_project.Properties.Resources.resources
+C:\Users\a\Desktop\PROJECT\najm_project\obj\Debug\najm_project.Reservation.resources
+C:\Users\a\Desktop\PROJECT\najm_project\obj\Debug\najm_project.Rooms.resources
+C:\Users\a\Desktop\PROJECT\najm_project\obj\Debug\najm_project.csproj.GenerateResource.Cache
+C:\Users\a\Desktop\najm_project\najm_project\bin\Debug\najm_project.exe.config
+C:\Users\a\Desktop\najm_project\najm_project\obj\Debug\najm_project.exe
+C:\Users\a\Desktop\najm_project\najm_project\obj\Debug\najm_project.pdb
+C:\Users\a\Desktop\najm_project\najm_project\bin\Debug\HDB.mdf
+C:\Users\a\Desktop\najm_project\najm_project\bin\Debug\HDB_log.ldf
+C:\Users\a\Desktop\najm_project\najm_project\bin\Debug\najm_project.exe
+C:\Users\a\Desktop\najm_project\najm_project\bin\Debug\najm_project.pdb
+C:\Users\a\Desktop\najm_project\najm_project\obj\Debug\najm_project.Clients.resources
+C:\Users\a\Desktop\najm_project\najm_project\obj\Debug\najm_project.Form1.resources
+C:\Users\a\Desktop\najm_project\najm_project\obj\Debug\najm_project.Properties.Resources.resources
+C:\Users\a\Desktop\najm_project\najm_project\obj\Debug\najm_project.Reservation.resources
+C:\Users\a\Desktop\najm_project\najm_project\obj\Debug\najm_project.Rooms.resources
+C:\Users\a\Desktop\najm_project\najm_project\obj\Debug\najm_project.csproj.GenerateResource.cache
+C:\Users\a\Desktop\najm_project\najm_project\bin\Debug\Database1.mdf
+C:\Users\a\Desktop\najm_project\najm_project\bin\Debug\Database1_log.ldf
+C:\Users\a\Desktop\najm_project\najm_project\obj\Debug\najm_project.csprojResolveAssemblyReference.cache
